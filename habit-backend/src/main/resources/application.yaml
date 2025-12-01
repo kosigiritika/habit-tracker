@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: habit-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/habitdb
+    username: postgres
+    password: postgres  # Change to your actual password
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    properties:
+      hibernate:
+        format_sql: true
